@@ -1,0 +1,9 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+*.tsbuildinfo
+npm-debug.log*
+.playwright-cli
+.wrangler-dev.*.log
+.cloudflared.*.log
